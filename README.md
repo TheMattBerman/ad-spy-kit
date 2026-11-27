@@ -15,8 +15,8 @@ a sample, not a verdict on them. Open the
 ## Get started: connect StealAds (primary)
 
 The fastest way to run the kit is with the StealAds MCP. Your agent pulls ads through it,
-so you don't need a ScrapeCreators key or a `.env` file. StealAds is in early access. Get
-access here: https://stealads.ai
+so you don't need a ScrapeCreators key or a `.env` file. Sign up free at
+https://app.stealads.ai/?utm_source=github&utm_medium=readme&utm_campaign=ad-spy-kit
 
 1. Add the MCP to your agent. In Claude Code:
 
@@ -28,8 +28,8 @@ access here: https://stealads.ai
    connect stealads. Codex and other agents: add the same URL as a remote (HTTP) MCP
    server and connect when it asks. If connecting drops you on the StealAds home page
    instead of back in your agent, go back to your agent and press connect again.
-2. Install the kit (below), then tell your agent: **"tear down [competitor]'s Black Friday
-   ads."** If the StealAds tools are in the session, the agent uses them.
+2. Install the kit (below), then tell your agent: **"tear down [competitor]'s
+   Meta ads."** If the StealAds tools are in the session, the agent uses them.
 
 No access yet? Skip to [Alternate path: a ScrapeCreators key](#alternate-path-a-scrapecreators-key-no-stealads-access-needed).
 It's a full path, not a demo.
@@ -71,7 +71,7 @@ keep paying for; you still look at it and make the call.
 npx skills add TheMattBerman/ad-spy-kit
 ```
 
-Then tell your agent: **"tear down [competitor]'s Black Friday ads."** The first time, the
+Then tell your agent: **"tear down [competitor]'s Meta ads."** The first time, the
 skill installs the browser it draws boards with (one command, it runs it for you).
 
 Or as a Claude Code plugin:
