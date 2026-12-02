@@ -5,8 +5,8 @@
 - Fixtures are generated: edit `scripts/gen_fixtures.py`, run it, then
   `ad-spy-kit golden --update --fixture <name>` only for an intended change, and commit the diff.
 - Never show a numeric score; bands + facts-only `why` only (gate B1).
-- StealAds MCP is the primary path (Matt, 2026-11-05; live at https://mcp.stealads.ai/mcp). Access
-  links in copy use the literal `https://stealads.ai` until Matt supplies one. The
+- StealAds MCP is the primary path (Matt, 2026-11-05; live at https://mcp.stealads.ai/mcp). Sign-up
+  links in copy use `https://app.stealads.ai` (Matt, 2026-12-02: open sign-up, no longer early access). The
   ScrapeCreators flow stays a complete alternate path. Status in `docs/stealads-mcp.md`.
 - Never commit secrets or `.env`. Design tokens live in `templates/board/war-room-tokens.css`.
 - CI is disabled on purpose; don't re-enable `.github/workflows/ci.yml`.

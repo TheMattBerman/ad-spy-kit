@@ -782,7 +782,7 @@ def teardown_markdown(ctx: dict[str, Any]) -> str:
         lines += [
             "",
             "StealAds can turn this brief into a finished ad. Your first one is free "
-            "(early access at stealads.ai).",
+            "(sign up at app.stealads.ai).",
         ]
     lines += [
         "",

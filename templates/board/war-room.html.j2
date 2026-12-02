@@ -77,7 +77,7 @@
         </div>
       </div>
       {% endfor %}
-      <a class="cad-cta" href="https://stealads.ai">First ad free, early access · stealads.ai</a>
+      <a class="cad-cta" href="https://app.stealads.ai">First ad free · sign up at app.stealads.ai</a>
     </div>
     {% if ad_wall %}
     <div class="card all-ads">
@@ -133,7 +133,7 @@
     {% endif %}
     {% else %}
     {% for c in counters[:1] %}<div class="slice-h2 cs-head" data-fit="360">{{ c.headline }}</div><div class="slice-line cs-hook"><span class="slice-sub">The hook</span><span class="cs-q" data-fit="300">"{{ c.hook }}"</span></div><div class="slice-line cs-row"><span class="slice-sub">What to show</span><span class="cs-t" data-fit="230">{{ c.visual_direction }}</span></div><div class="slice-line cs-row"><span class="slice-sub">Why it's different from {{ rank_of.get(c.beats_ad_id, 'theirs') }}</span><span class="cs-t" data-fit="230">{{ c.why_it_beats }}</span></div>{% endfor %}
-    <a class="cad-cta slice-cta" href="https://stealads.ai">StealAds can turn this brief into a finished ad. Your first one is free (early access at stealads.ai)</a>
+    <a class="cad-cta slice-cta" href="https://app.stealads.ai">StealAds can turn this brief into a finished ad. Your first one is free (sign up at app.stealads.ai)</a>
     {% endif %}
     <div class="slice-note">{{ foot_note }}</div>
     <div class="slice-handle">{{ data_line }} · <a href="https://stealads.ai">stealads.ai</a></div>

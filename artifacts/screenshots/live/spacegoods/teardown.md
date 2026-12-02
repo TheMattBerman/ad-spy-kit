@@ -64,7 +64,7 @@ We checked 24 Spacegoods ads. Labels: winner: live 120+ days, or 60+ days with 3
 - What to show: Three pouches stacked on a kitchen counter at sunrise, bold BLACK FRIDAY STOCK-UP headline
 - Why it's different from #01: Their #01 ad says 58% off in the video, but none of these ads name Black Friday, said or written. This one puts the sale in the first line.
 
-StealAds can turn this brief into a finished ad. Your first one is free (early access at stealads.ai).
+StealAds can turn this brief into a finished ad. Your first one is free (sign up at app.stealads.ai).
 
 Running long doesn't prove an ad works. It shows what they keep paying for.
 

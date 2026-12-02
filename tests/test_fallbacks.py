@@ -29,7 +29,7 @@ def test_scrapecreators_missing_key_names_the_fix(no_keys):
     assert "replay --sample foldbrook" in text
     # The StealAds route comes first, with the access placeholder and the MCP URL.
     assert text.index("StealAds") < text.index("ScrapeCreators key")
-    assert "https://stealads.ai" in text
+    assert "https://app.stealads.ai" in text
     assert "https://mcp.stealads.ai/mcp" in text
 
 

@@ -1,6 +1,6 @@
 {
   "rule_version": "w2",
-  "computed_at": "2026-11-06T00:20:59.161463+00:00",
+  "computed_at": "2026-12-02T16:50:24.003186+00:00",
   "pool_size": 8,
   "rank_source": "find_bangers",
   "thin_signal": false,
@@ -123,6 +123,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "dewbar.example",
       "dedupe_key": "group:meta-dew-001",
       "facebook_ad_id": null,
       "transcript": null,
@@ -168,6 +169,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "dewbar.example",
       "dedupe_key": "group:meta-dew-002",
       "facebook_ad_id": null,
       "transcript": null,
@@ -213,6 +215,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "dewbar.example",
       "dedupe_key": "group:meta-dew-003",
       "facebook_ad_id": null,
       "transcript": null,
@@ -258,6 +261,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "dewbar.example",
       "dedupe_key": "group:meta-dew-004",
       "facebook_ad_id": null,
       "transcript": "Okay, two jars in and my skin barrier finally stopped flaking. I was using three products before this. Now it's one.",
@@ -304,6 +308,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "dewbar.example",
       "dedupe_key": "group:meta-dew-005",
       "facebook_ad_id": null,
       "transcript": null,
@@ -349,6 +354,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "dewbar.example",
       "dedupe_key": "group:meta-dew-006",
       "facebook_ad_id": null,
       "transcript": null,

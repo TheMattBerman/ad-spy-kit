@@ -29,7 +29,7 @@ not confirmed whether search costs credits. The tool names differ from dev, see 
 5. [x] Durable media URLs load logged-out: `generated.stealads.ai/originals/…` images
    downloaded with no auth during `ingest` (dev).
 6. [x] README "From brief to ad" section, doctor line, and the counter panel line
-   "StealAds can turn this brief into a finished ad (early access at stealads.ai)" (1.6.0).
+   "StealAds can turn this brief into a finished ad (sign up at app.stealads.ai)" (1.6.0).
 7. [x] Public copy now leads with the MCP (2026-11-05): README "Get started", skills,
    doctor.sh and the missing-key message show the URL and `https://stealads.ai`.
 

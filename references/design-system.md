@@ -17,7 +17,7 @@ two-line headline with the label legend → **left** "Ads they keep running" (6 
 16:9, never cropped; play badge on video) beside rank, band, verbatim hook, facts-only why)
 → **middle** offers, formats (crowded / worn out / open), hooks → **right** the opening,
 steal / skip, counter-ad brief (headline, hook, visual, why it's different from theirs, then
-"StealAds can turn this brief into a finished ad (early access at stealads.ai)") → footer
+"StealAds can turn this brief into a finished ad (sign up at app.stealads.ai)") → footer
 (pulled date + stealads.ai link, nothing else). Ads are named by rank (#01), never by ad ID.
 No disclaimer lines. Every word on the board is plain: no codes, no em dashes, no claims
 about results.

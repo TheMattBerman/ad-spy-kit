@@ -1,6 +1,6 @@
 {
   "rule_version": "w2",
-  "computed_at": "2026-11-06T00:21:12.701369+00:00",
+  "computed_at": "2026-12-02T16:50:41.378876+00:00",
   "pool_size": 24,
   "rank_source": "find_bangers",
   "thin_signal": false,
@@ -131,6 +131,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1581350723608778",
       "facebook_ad_id": "1513163003271861",
       "spoken_opener": "Apology to everyone who bought Rainbow Dust from our videos.",
@@ -186,6 +187,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1559701595072321",
       "facebook_ad_id": "1352528872877345",
       "spoken_opener": "so spacegoods isn't just like a january reset, i absolutely love it.",
@@ -241,6 +243,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:2760340244353187",
       "facebook_ad_id": "1023562560565075",
       "spoken_opener": "Want sharper focus? Take Lion's Mane. Want steady all-day energy? Take Cordyceps. Feeling anxious",
@@ -296,6 +299,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1018369770824821",
       "facebook_ad_id": "2102429927288102",
       "spoken_opener": "Right now, you can get a double discount on Rainbow Dust. Here's how you get it. Tap that link.",
@@ -351,6 +355,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1049436338031721",
       "facebook_ad_id": "1105392432014961",
       "opening_visual": "A man making coffee in a glass.",
@@ -406,6 +411,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:27698519823161916",
       "facebook_ad_id": "825123860594864",
       "spoken_opener": "If you have man boobs, don't buy Rainbow Dust.",
@@ -460,6 +466,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1375121051439343",
       "facebook_ad_id": "1529606555028911",
       "onscreen_text": "My husband dropped 25lbs after swapping his morning coffee for this. I thought it was a fluke until I tried it. 9lbs down and my bloating's gone completely! Sleeping through the night for the first time in years too.",
@@ -515,6 +522,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:2262137407965904",
       "facebook_ad_id": "1383962017160184",
       "transcript": null,
@@ -567,6 +575,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:882557077995463",
       "facebook_ad_id": "1700628197667330",
       "spoken_opener": "And the crash, this just seems to last.",
@@ -621,6 +630,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1410661150915008",
       "facebook_ad_id": "1628595105332719",
       "spoken_opener": "Nine months I've been drinking Rainbow dust now",
@@ -675,6 +685,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1407504007910411",
       "facebook_ad_id": "1094789646554573",
       "onscreen_text": "Get your starter pack for just today for just \u00a334!",
@@ -727,6 +738,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "group:1079996471042029",
       "facebook_ad_id": "1429950015705655",
       "spoken_opener": "We challenged 100 fat blokes to switch their morning drink for this mushroom blend.",

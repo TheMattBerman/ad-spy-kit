@@ -2,6 +2,8 @@
   "competitor_id": "cmp_fizzwell_fixture",
   "pulled_at": "2026-10-28T18:00:00Z",
   "source": "stealads",
+  "schema_version": null,
+  "reply_format": "text",
   "recorded_from": "",
   "collect_mode": "full",
   "total_available": 8,
@@ -40,6 +42,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "meta-fz-001",
       "facebook_ad_id": null,
       "transcript": null,
@@ -84,6 +87,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "meta-fz-002",
       "facebook_ad_id": null,
       "transcript": null,
@@ -128,6 +132,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "meta-fz-003",
       "facebook_ad_id": null,
       "transcript": null,
@@ -172,6 +177,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "meta-fz-004",
       "facebook_ad_id": null,
       "transcript": null,
@@ -216,6 +222,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "meta-fz-005",
       "facebook_ad_id": null,
       "transcript": null,
@@ -260,6 +267,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "meta-fz-006",
       "facebook_ad_id": null,
       "transcript": null,
@@ -304,6 +312,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "",
       "facebook_ad_id": null,
       "transcript": null,
@@ -347,6 +356,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "fizzwell.example",
       "dedupe_key": "",
       "facebook_ad_id": null,
       "transcript": null,

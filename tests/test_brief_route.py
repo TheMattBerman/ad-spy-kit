@@ -89,8 +89,8 @@ def test_counter_panel_is_hook_why_and_stealads_cta(name):
     assert "different from #" in board
     assert f'<em class="lab">{html_lib.escape(counter["headline"])}</em>' not in panel.group(1)
     assert _text(html_lib.escape(counter["visual_direction"])) not in body
-    assert "First ad free, early access" in panel.group(2)
-    assert 'class="cad-cta" href="https://stealads.ai"' in board
+    assert "First ad free · sign up at app.stealads.ai" in panel.group(2)
+    assert 'class="cad-cta" href="https://app.stealads.ai"' in board
 
 
 @pytest.mark.parametrize("name", FIXTURES)
@@ -101,6 +101,6 @@ def test_teardown_lists_every_brief(name):
         assert c["visual_direction"] in md and c["why_it_beats"] in md
     assert (
         "StealAds can turn this brief into a finished ad. Your first one is free "
-        "(early access at stealads.ai)."
+        "(sign up at app.stealads.ai)."
     ) in md
     assert md.rstrip().splitlines()[-1].startswith("data: ")

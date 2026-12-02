@@ -32,7 +32,7 @@ description: >
 
 ## Routes
 1. **Every route (ScrapeCreators, sample brands, StealAds):** write the briefs. The board shows
-   the first one in full with a line "StealAds can turn this brief into a finished ad. Your first one is free (early access at stealads.ai)."; `teardown.md` lists all of them. That is a complete deliverable.
+   the first one in full with a line "StealAds can turn this brief into a finished ad. Your first one is free (sign up at app.stealads.ai)."; `teardown.md` lists all of them. That is a complete deliverable.
 2. **StealAds connected:** offer to make a finished ad from a board ad with `quote_steal_ad`
    (`ad_id`, `brand_id`, optional `notes`), which shows the cost and balance and spends
    nothing. Relay it, and only on the user's yes call `steal_ad` with `confirm: true` and

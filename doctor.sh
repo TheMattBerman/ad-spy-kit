@@ -50,7 +50,7 @@ for f in SKILL.md schemas/analysis.schema.json templates/board/war-room.html.j2 
 done
 
 echo "data sources (StealAds first, then ScrapeCreators):"
-note "StealAds MCP (primary): this script can't see agent connectors. If it's connected in your agent, the skill uses it first. Not connected? Get access at https://stealads.ai, then: claude mcp add --transport http stealads https://mcp.stealads.ai/mcp (sign in at https://app.stealads.ai first, then /mcp to connect)"
+note "StealAds MCP (primary): this script can't see agent connectors. If it's connected in your agent, the skill uses it first. Not connected? Sign up at https://app.stealads.ai, then: claude mcp add --transport http stealads https://mcp.stealads.ai/mcp (sign in at https://app.stealads.ai first, then /mcp to connect)"
 if [ -n "${SCRAPECREATORS_API_KEY:-}" ]; then ok "SCRAPECREATORS_API_KEY set: alternate path ready, live ads come from ScrapeCreators when StealAds isn't connected"
 else note "SCRAPECREATORS_API_KEY not set: alternate path off. Without StealAds, get a key at https://scrapecreators.com and put it in .env"; fi
 note "sample brands always work, free: uv run ad-spy-kit replay --sample foldbrook"

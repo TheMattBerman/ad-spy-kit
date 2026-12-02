@@ -44,7 +44,7 @@ Foldbrook has 4 Black Friday ads still running. Labels: winner: live 120+ days, 
 - What to show: Matte black wallet on walnut, warm holiday light, ribbon, no % badge
 - Why it's different from #01: Their longest-running ad leads with the discount. None of their ads sell the gift, so this one says what they don't.
 
-StealAds can turn this brief into a finished ad. Your first one is free (early access at stealads.ai).
+StealAds can turn this brief into a finished ad. Your first one is free (sign up at app.stealads.ai).
 
 Running long doesn't prove an ad works. It shows what they keep paying for.
 

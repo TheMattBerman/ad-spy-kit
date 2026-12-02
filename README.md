@@ -15,8 +15,7 @@ a sample, not a verdict on them. Open the
 ## Get started: connect StealAds (primary)
 
 The fastest way to run the kit is with the StealAds MCP. Your agent pulls ads through it,
-so you don't need a ScrapeCreators key or a `.env` file. StealAds is in early access. Get
-access here: https://stealads.ai
+so you don't need a ScrapeCreators key or a `.env` file. Sign up here: https://app.stealads.ai
 
 1. Add the MCP to your agent. In Claude Code:
 
@@ -31,7 +30,7 @@ access here: https://stealads.ai
 2. Install the kit (below), then tell your agent: **"tear down [competitor]'s Black Friday
    ads."** If the StealAds tools are in the session, the agent uses them.
 
-No access yet? Skip to [Alternate path: a ScrapeCreators key](#alternate-path-a-scrapecreators-key-no-stealads-access-needed).
+Rather use your own key? Skip to [Alternate path: a ScrapeCreators key](#alternate-path-a-scrapecreators-key-no-stealads-account-needed).
 It's a full path, not a demo.
 
 ## What you get
@@ -108,11 +107,11 @@ uv run ad-spy-kit replay --sample live/spacegoods   # the real recording above
 `foldbrook`, `dewbar` and `fizzwell` are made-up brands with made-up ads. Every one of their
 boards says so in the header.
 
-## Alternate path: a ScrapeCreators key (no StealAds access needed)
+## Alternate path: a ScrapeCreators key (no StealAds account needed)
 
-Don't have StealAds access yet? Use this. Same boards, same labels. You pay ScrapeCreators
+No StealAds account? Use this. Same boards, same labels. You pay ScrapeCreators
 per request instead (costs below), and the kit quotes every cost before it spends. When you
-get StealAds access (https://stealads.ai), connect it and the agent uses it first.
+sign up for StealAds (https://app.stealads.ai), connect it and the agent uses it first.
 
 Add a [ScrapeCreators](https://scrapecreators.com) key to a `.env` file in the folder you
 run from (`SCRAPECREATORS_API_KEY=...`), or export it. Then:
@@ -180,7 +179,62 @@ agent then reads the rivals you name one at a time (details in `SKILL.md`).
 Every board ends with a written counter-ad brief, on the board and in `teardown.md`. Hand it
 to your designer, or use it as a prompt in any image tool.
 
-StealAds can turn this brief into a finished ad. Your first one is free. Access: https://stealads.ai
+StealAds can turn this brief into a finished ad. Your first one is free. Sign up: https://app.stealads.ai
+
+## Go deeper: the gap map (long runners only)
+
+The board finds one opening. The gap map finds their money angle and ranks every opening
+their oldest ads leave you. Run it on a brand with a lot of live ads.
+
+1. Pull only the ads they've funded for 90+ days:
+
+   ```bash
+   uv run ad-spy-kit run "<brand>" --min-days 90 --max-ads 90
+   uv run ad-spy-kit onscreen <folder>
+   ```
+
+   Or tell your agent: **"pull [brand]'s ads that have run 90+ days, then read the on-screen
+   text."** Raise `--max-ads` for a big advertiser. The cost is quoted first.
+2. Paste this to your agent, in the same session:
+
+```text
+Gap map for <brand>. Use only the ads in <folder> that have run 90+ days.
+
+1. For each ad, write one row:
+   - first frame: the biggest on-screen words, or the first 3 seconds of a video
+   - pain phrase: the problem it names, quoted word for word
+   - offer: what you get for clicking, quoted word for word
+   - landing page headline: open the landing URL and copy the H1. If it's an instant
+     form or there's no URL, write "instant form" or "none"
+   - format: image, video, carousel, catalog
+   Skip template text like {{product.name}} and quote the real caption instead.
+
+2. Cluster the rows by angle (the promise plus the offer). Name each cluster, count it,
+   and list its ad IDs. The biggest cluster is their money angle. Quote its best example.
+
+3. Rank the openings these long runners never use, in four buckets:
+   - a pain they never name
+   - proof they never show (numbers, named customers, before/after)
+   - an offer they never lead with (check their pricing page)
+   - a format they barely run
+   Count how many long runners ignore each one, and confirm against all their live
+   ads if you have them. Only list a gap you checked in the rows. Never invent a number.
+
+4. For the top 3 gaps, one line each:
+   the opening | how many long runners ignore it | the hook structure to keep from
+   their money angle | a 3-line brief (headline, first frame, body) written in my
+   buyer's words, not theirs.
+
+Steal the structure, never the ad. No logos, no copied lines.
+```
+
+A real run: Ramp, Dec 2, 2026. Of 556 live US ads, 52 had run 90+ days.
+- **Money angle:** 22 of the 52 are one offer: "book a demo, get AirPods / an Oura ring /
+  WHOOP / a walking pad."
+- **Format:** 35 of the 52 go to an instant form.
+- **Gaps:** none of the 52 put a dollar number on a customer's savings. None mention
+  employees paying out of pocket. Their $0 plan appears in 0 of 556. 25 carousels were live
+  and none had lasted 6 weeks.
 
 ## Commands
 

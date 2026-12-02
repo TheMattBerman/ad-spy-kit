@@ -47,7 +47,7 @@ Fizzwell has 4 Black Friday ads running, all discounts and packs. Labels: winner
 - What to show: Cans on a crowded holiday table, hands reaching in, no % badge
 - Why it's different from #01: Fizzwell's ads sell discounts and packs. None puts the can at the party, where the holiday buying happens.
 
-StealAds can turn this brief into a finished ad. Your first one is free (early access at stealads.ai).
+StealAds can turn this brief into a finished ad. Your first one is free (sign up at app.stealads.ai).
 
 Running long doesn't prove an ad works. It shows what they keep paying for.
 

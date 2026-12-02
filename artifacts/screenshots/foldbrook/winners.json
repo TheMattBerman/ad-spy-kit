@@ -1,6 +1,6 @@
 {
   "rule_version": "w2",
-  "computed_at": "2026-11-06T00:21:08.408266+00:00",
+  "computed_at": "2026-12-02T16:50:36.393550+00:00",
   "pool_size": 8,
   "rank_source": "find_bangers",
   "thin_signal": false,
@@ -123,6 +123,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "foldbrook.example",
       "dedupe_key": "group:meta-foldbrook-001",
       "facebook_ad_id": null,
       "transcript": "I've carried the same wallet for six years. Black Friday is the one week Foldbrook goes up to 47% off, so I grabbed the ring too.",
@@ -168,6 +169,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "foldbrook.example",
       "dedupe_key": "group:meta-foldbrook-002",
       "facebook_ad_id": null,
       "transcript": null,
@@ -213,6 +215,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "foldbrook.example",
       "dedupe_key": "group:meta-foldbrook-003",
       "facebook_ad_id": null,
       "transcript": null,
@@ -258,6 +261,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "foldbrook.example",
       "dedupe_key": "group:meta-foldbrook-004",
       "facebook_ad_id": null,
       "transcript": null,
@@ -303,6 +307,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "foldbrook.example",
       "dedupe_key": "group:meta-foldbrook-005",
       "facebook_ad_id": null,
       "transcript": null,
@@ -348,6 +353,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "foldbrook.example",
       "dedupe_key": "group:meta-foldbrook-006",
       "facebook_ad_id": null,
       "transcript": null,

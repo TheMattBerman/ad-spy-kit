@@ -206,7 +206,7 @@ reads spend no credits (they share a daily reading allowance, so keep them modes
 2. **No StealAds tools, `SCRAPECREATORS_API_KEY` set:** `ad-spy-kit run "<brand>"` (quote
    first, below). Same boards and labels.
 3. **Neither:** show a sample brand, then tell the user both options, StealAds first:
-   - StealAds (primary, early access): get access at https://stealads.ai, then
+   - StealAds (primary): sign up at https://app.stealads.ai, then
      `claude mcp add --transport http stealads https://mcp.stealads.ai/mcp` and `/mcp` to
      connect, signed in at https://app.stealads.ai first (other agents: add `https://mcp.stealads.ai/mcp` as a remote HTTP MCP server).
    - ScrapeCreators key: get one at https://scrapecreators.com, put

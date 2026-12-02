@@ -2,6 +2,8 @@
   "competitor_id": "104163495557745",
   "pulled_at": "2026-10-29T12:00:00-05:00",
   "source": "stealads",
+  "schema_version": null,
+  "reply_format": "text",
   "recorded_from": "StealAds dev MCP (mcp-dev.stealads.ai), read-only tool call; re-recorded after MCP PR #3163 (hook object)",
   "collect_mode": "full",
   "total_available": 24,
@@ -46,6 +48,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1581350723608778",
       "facebook_ad_id": "1513163003271861",
       "spoken_opener": "Apology to everyone who bought Rainbow Dust from our videos.",
@@ -100,6 +103,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1559701595072321",
       "facebook_ad_id": "1352528872877345",
       "spoken_opener": "so spacegoods isn't just like a january reset, i absolutely love it.",
@@ -154,6 +158,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "2760340244353187",
       "facebook_ad_id": "1023562560565075",
       "spoken_opener": "Want sharper focus? Take Lion's Mane. Want steady all-day energy? Take Cordyceps. Feeling anxious",
@@ -208,6 +213,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1018369770824821",
       "facebook_ad_id": "2102429927288102",
       "spoken_opener": "Right now, you can get a double discount on Rainbow Dust. Here's how you get it. Tap that link.",
@@ -262,6 +268,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1049436338031721",
       "facebook_ad_id": "1105392432014961",
       "opening_visual": "A man making coffee in a glass.",
@@ -314,6 +321,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "27698519823161916",
       "facebook_ad_id": "825123860594864",
       "spoken_opener": "If you have man boobs, don't buy Rainbow Dust.",
@@ -367,6 +375,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1049436338031721",
       "facebook_ad_id": "1580447923613427",
       "onscreen_text": "My husband replaced his morning coffee with Rainbow Dust and lost a stone without changing his diet.",
@@ -419,6 +428,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1375121051439343",
       "facebook_ad_id": "1529606555028911",
       "onscreen_text": "My husband dropped 25lbs after swapping his morning coffee for this. I thought it was a fluke until I tried it. 9lbs down and my bloating's gone completely! Sleeping through the night for the first time in years too.",
@@ -471,6 +481,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1407504007910411",
       "facebook_ad_id": "1094789646554573",
       "onscreen_text": "Get your starter pack for just today for just \u00a334!",
@@ -522,6 +533,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "882557077995463",
       "facebook_ad_id": "1700628197667330",
       "spoken_opener": "And the crash, this just seems to last.",
@@ -575,6 +587,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "2262137407965904",
       "facebook_ad_id": "1383962017160184",
       "transcript": null,
@@ -626,6 +639,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1410661150915008",
       "facebook_ad_id": "1628595105332719",
       "spoken_opener": "Nine months I've been drinking Rainbow dust now",
@@ -679,6 +693,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1079996471042029",
       "facebook_ad_id": "1429950015705655",
       "spoken_opener": "We challenged 100 fat blokes to switch their morning drink for this mushroom blend.",
@@ -732,6 +747,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1375121051439343",
       "facebook_ad_id": "1831083381191163",
       "onscreen_text": "My husband dropped 25lbs after swapping his morning coffee for this. I thought it was a fluke until I tried it. 9lbs down and my bloating's gone completely! Sleeping through the night for the first time in years too.",
@@ -784,6 +800,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "",
       "facebook_ad_id": "1053298057456931",
       "onscreen_text": "Coffee = cortisol. This is better",
@@ -835,6 +852,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "",
       "facebook_ad_id": "956380390825686",
       "onscreen_text": "Coffee = cortisol. This is better",
@@ -886,6 +904,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "",
       "facebook_ad_id": "1648070103592719",
       "onscreen_text": "Hormonal belly?",
@@ -937,6 +956,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1044804058523376",
       "facebook_ad_id": "1730673221530364",
       "spoken_opener": "Three monsters a day on site, he swapped them for this for a month. Wait till the end.",
@@ -990,6 +1010,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1506830827917747",
       "facebook_ad_id": "2859911251055482",
       "spoken_opener": "Sorry, lad. You cannot be wearing this shirt past this area, it's prohibited.",
@@ -1042,6 +1063,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1684838925945717",
       "facebook_ad_id": "1106428035088207",
       "transcript": null,
@@ -1092,6 +1114,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1434826115177105",
       "facebook_ad_id": "852620644508479",
       "onscreen_text": "Use my code HOBSON for 20% off your starter kit \ud83d\udc97\ud83c\udf08",
@@ -1143,6 +1166,7 @@
           "kind": "video_preview"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "1806237947047056",
       "facebook_ad_id": "1404707451637864",
       "spoken_opener": "Okay, so we have our glass with ice.",
@@ -1196,6 +1220,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "2272582940175674",
       "facebook_ad_id": "1424369686226248",
       "onscreen_text": "Get your starter pack for just today for just \u00a334!",
@@ -1247,6 +1272,7 @@
           "kind": "image"
         }
       ],
+      "landing_domain": "",
       "dedupe_key": "2154381165144364",
       "facebook_ad_id": "1468647458437309",
       "transcript": null,

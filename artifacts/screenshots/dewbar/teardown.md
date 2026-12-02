@@ -47,7 +47,7 @@ Dewbar has 4 Black Friday ads running, every one a set or a gift. Labels: winner
 - What to show: Split frame, same person, natural light, no makeup, no % badge
 - Why it's different from #04: Every Dewbar ad on this board sells a set or a gift. None shows skin that changed, so this one leads with proof, not packaging.
 
-StealAds can turn this brief into a finished ad. Your first one is free (early access at stealads.ai).
+StealAds can turn this brief into a finished ad. Your first one is free (sign up at app.stealads.ai).
 
 Running long doesn't prove an ad works. It shows what they keep paying for.
 

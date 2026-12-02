@@ -38,8 +38,8 @@ def missing_scrapecreators_key() -> MissingKey:
     return MissingKey(
         "SCRAPECREATORS_API_KEY isn't set, so I can't check live ads.",
         fix=(
-            "Two ways to fix this. StealAds (primary, early access): get access at "
-            "https://stealads.ai, run `claude mcp add --transport http stealads "
+            "Two ways to fix this. StealAds (primary): sign up at "
+            "https://app.stealads.ai, run `claude mcp add --transport http stealads "
             "https://mcp.stealads.ai/mcp`, then sign in at https://app.stealads.ai and "
             "connect with /mcp. Or a ScrapeCreators key: "
             "get one at https://scrapecreators.com and add SCRAPECREATORS_API_KEY=... to a "
