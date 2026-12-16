@@ -30,6 +30,16 @@ so you don't need a ScrapeCreators key or a `.env` file. Sign up here: https://a
 2. Install the kit (below), then tell your agent: **"tear down [competitor]'s Black Friday
    ads."** If the StealAds tools are in the session, the agent uses them.
 
+### Use it in ChatGPT
+
+StealAds is also a ChatGPT plugin. Add it from the
+[StealAds plugin page](https://chatgpt.com/plugins/plugin_asdk_app_6af4d9f919e881919481e27ee24f1c9c),
+sign in with your StealAds account, then ask ChatGPT something like **"show me
+[competitor]'s longest-running Meta ads."** It pulls ads from the same account, so it's a
+quick way to look around without installing anything. The board, `teardown.md` and the
+X slices come from the kit itself, so for those use an agent that can run it, like Claude
+Code or Codex.
+
 Rather use your own key? Skip to [Alternate path: a ScrapeCreators key](#alternate-path-a-scrapecreators-key-no-stealads-account-needed).
 It's a full path, not a demo.
 
